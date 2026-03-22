@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Тетрис</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game">
+        <canvas id="gameCanvas" width="300" height="600"></canvas>
+        
+        <div class="info">
+            <h2>ТЕТРИС</h2>
+            
+            <div class="score">
+                <p>СЧЕТ:</p>
+                <p id="scoreValue">0</p>
+            </div>
+            
+            <div class="next">
+                <p>СЛЕДУЮЩАЯ:</p>
+                <canvas id="nextCanvas" width="120" height="120"></canvas>
+            </div>
+            
+            <button id="restartBtn">НОВАЯ ИГРА</button>
+            
+            <div class="controls">
+                <p>← → - движение</p>
+                <p>↑ - поворот фигуры</p>
+                <p>↓ - ускорение</p>
+                <p>ПРОБЕЛ-сброс вниз</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

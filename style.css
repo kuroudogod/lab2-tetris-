@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #1a2a3a;
+    font-family: monospace;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game {
+    display: flex;
+    gap: 20px;
+    background: #0f1a24;
+    padding: 20px;
+    border-radius: 15px;
+}
+#gameCanvas {
+    background: #000;
+    border: 2px solid #ffd700;
+}
+.info {
+    background: #0a0f14;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+.info h2 {
+    color: #ffd700;
+    margin-bottom: 20px;
+}
+
+.score {
+    background: #000;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+#scoreValue {
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff6b6b;
+}
+.next {
+    margin: 15px 0;
+}
+#nextCanvas {
+    background: #000;
+    border: 1px solid #ffd700;
+    margin: 5px auto;
+}
+button {
+    background: #ffd700;
+    color: #000;
+    border: none;
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    margin: 10px 0;
+}
+button:hover {
+    background: #ffed4e;
+}
+.controls {
+    margin-top: 15px;
+    font-size: 12px;
+    text-align: left;
+    background: #000;
+    padding: 8px;
+    border-radius: 8px;
+}
+.controls p {
+    margin: 3px 0;
+}
